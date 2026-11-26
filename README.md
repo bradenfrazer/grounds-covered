@@ -10,23 +10,24 @@ requests.
 
 ## First publish
 
-1. Create a **public** repository named `grounds-covered` on GitHub with no
-   README or license, so the first push has somewhere to go.
-2. From this folder:
+This folder is already a Git repository with one commit and the `main` branch.
+The only steps left need your GitHub account:
+
+1. Create a **public** repository named `grounds-covered` at
+   <https://github.com/new>. Do not add a README, license, or `.gitignore`.
+2. Push:
 
    ```sh
-   git init -b main
-   git add .
-   git commit -m "Add support and privacy pages"
-   git remote add origin git@github.com:<username>/grounds-covered.git
+   cd ~/GitHub/grounds-covered
+   git remote add origin https://github.com/bradenfrazer/grounds-covered.git
    git push -u origin main
    ```
 
 3. In the repository, open **Settings → Pages**.
 4. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then save.
 5. Wait for the first deployment, then check both URLs:
-   - `https://<username>.github.io/grounds-covered/`
-   - `https://<username>.github.io/grounds-covered/privacy/`
+   - <https://bradenfrazer.github.io/grounds-covered/>
+   - <https://bradenfrazer.github.io/grounds-covered/privacy/>
 6. Paste them into App Store Connect:
    - **App Information → Support URL**
    - **App Privacy → Privacy Policy URL**
