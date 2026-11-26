@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grounds Covered — Support</title>
+  <meta name="description" content="Help and contact for Grounds Covered, a private coffee journal for iPhone.">
+  <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1713" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="./">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 8h11v5.5A4.5 4.5 0 0 1 11.5 18h-2A4.5 4.5 0 0 1 5 13.5V8Z"/>
+        <path d="M16 9h1.5a2.5 2.5 0 0 1 0 5H16"/>
+        <path d="M4 20h13"/>
+      </svg>
+      Grounds Covered
+    </a>
+
+    <nav aria-label="Site">
+      <a href="./" aria-current="page">Support</a>
+      <a href="privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Support</h1>
+
+    <p class="lede">
+      Grounds Covered is a private coffee journal for iPhone. Drop a pin on a
+      shop, rate the drink, add a note and photos, and watch your own map fill in.
+    </p>
+
+    <div class="callout">
+      <h2>Contact</h2>
+      <p>
+        Email <a href="mailto:bradenfrazer+support@gmail.com?subject=Grounds%20Covered%20Support">bradenfrazer+support@gmail.com</a>.
+        This is a one-person project, so replies usually take a few days.
+      </p>
+      <p class="muted">
+        Including your app version and iOS version makes a problem much easier
+        to reproduce. Both are in the app under <strong>Profile → Settings → About</strong>.
+      </p>
+    </div>
+
+    <h2>Common questions</h2>
+
+    <details>
+      <summary>How do I log a visit?</summary>
+      <p>
+        Tap the <strong>+</strong> on the map, type the coffee shop's name, and
+        pick it from your saved shops, Apple Maps, or the map pin. The date,
+        drink, rating, note, and photos are all optional. The shop is the only
+        required field.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I fix a mistake?</summary>
+      <p>
+        Swipe a visit left in the Journal, Profile, or Shop History, or
+        long-press it, then choose <strong>Edit</strong>. You can change the
+        shop, date, drink, rating, note, first-visit flag, and photos.
+      </p>
+      <p>
+        To correct a shop's name or map pin, open its history and use the menu
+        in the top corner to choose <strong>Edit Shop</strong>. Every visit stays
+        attached.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I get a copy of my journal?</summary>
+      <p>
+        <strong>Profile → Settings → Export Journal</strong> creates a ZIP file
+        with a <code>journal.json</code> data file, a <code>visits.csv</code>
+        spreadsheet, a README, and your photos. Share it to Files, Mail, or
+        anywhere else from the system share sheet.
+      </p>
+      <p>
+        The export is a copy, not a restore file. Importing a backup is not
+        supported yet.
+      </p>
+    </details>
+
+    <details>
+      <summary>Why does the app say iCloud sync is off?</summary>
+      <p>
+        Sync needs an iCloud account signed in on the device. Development builds
+        are local-only by design; App Store builds sync through your own private
+        iCloud database. If sync is unavailable, the app still saves to this
+        device and shows a notice at the top.
+      </p>
+    </details>
+
+    <details>
+      <summary>Where is my data stored?</summary>
+      <p>
+        In your private iCloud database. Nobody else can read it, including the
+        developer. See the <a href="privacy/">privacy policy</a> for details.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I delete everything?</summary>
+      <p>
+        <strong>Profile → Settings → Delete All Data</strong> removes every
+        visit, shop, and photo. Deleting the app also removes its local copy;
+        iCloud data is removed when the app's data is deleted from iCloud.
+      </p>
+    </details>
+
+    <details>
+      <summary>Why isn't there an iPad version?</summary>
+      <p>
+        Version 1.0 is iPhone-only so it can be tested properly on a phone
+        first. An iPad layout may come later.
+      </p>
+    </details>
+
+    <h2>While testing a beta</h2>
+    <p>
+      TestFlight has its own feedback sheet, which attaches diagnostics
+      automatically. Use that when it is available, or email the address above
+      if you would rather write it out.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <a href="privacy/">Privacy</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:bradenfrazer+support@gmail.com">bradenfrazer+support@gmail.com</a>
+    </p>
+    <p class="muted">© 2026 Braden Frazer</p>
+  </footer>
+</body>
+</html>
