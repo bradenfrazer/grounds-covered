@@ -8,32 +8,31 @@ requests.
 - `privacy/index.html` — Privacy Policy URL
 - `styles.css` — shared by both pages
 
-## First publish
+## Publishing
 
-This folder is already a Git repository with one commit and the `main` branch.
-The only steps left need your GitHub account:
+Live, built from `main` / root by GitHub Pages:
 
-1. Create a **public** repository named `grounds-covered` at
-   <https://github.com/new>. Do not add a README, license, or `.gitignore`.
-2. Push:
+- Support: <https://bradenfrazer.github.io/grounds-covered/>
+- Privacy: <https://bradenfrazer.github.io/grounds-covered/privacy/>
 
-   ```sh
-   cd ~/GitHub/grounds-covered
-   git remote add origin https://github.com/bradenfrazer/grounds-covered.git
-   git push -u origin main
-   ```
+To update, edit the files, commit, and push to `main`. Pages rebuilds in about a
+minute:
 
-3. In the repository, open **Settings → Pages**.
-4. Choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then save.
-5. Wait for the first deployment, then check both URLs:
-   - <https://bradenfrazer.github.io/grounds-covered/>
-   - <https://bradenfrazer.github.io/grounds-covered/privacy/>
-6. Paste them into App Store Connect:
-   - **App Information → Support URL**
-   - **App Privacy → Privacy Policy URL**
+```sh
+git add .
+git commit -m "Update the support page"
+git push
+```
 
-GitHub Pages adds HTTPS automatically. Allow a few minutes for the certificate
-on the first deployment.
+The repository is public and Pages is already enabled (Settings → Pages →
+**Deploy from a branch**, `main`, `/ (root)`). GitHub Pages adds HTTPS
+automatically.
+
+Both URLs still need to be pasted into App Store Connect once the app record
+exists:
+
+- **App Information → Support URL**
+- **App Privacy → Privacy Policy URL**
 
 ## Change the contact address
 
