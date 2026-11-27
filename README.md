@@ -49,15 +49,16 @@ which drives the Settings row. Keep the site and the app in agreement.
 ## Keep three things aligned
 
 The policy text, the App Privacy answers in App Store Connect, and the app's
-`PrivacyInfo.xcprivacy` describe the same data. If one changes, change the
-others:
+`PrivacyInfo.xcprivacy` all say the same thing: **the app collects no data.**
+There is no server and no third-party SDK; the journal lives in the user's
+private CloudKit database, which the developer cannot read. App Store Connect
+should therefore answer "No" to data collection, and the manifest's
+`NSPrivacyCollectedDataTypes` should stay empty.
 
-- Precise location
-- Photos or videos
-- Other user content (shop names, drink names, notes, ratings)
-
-All three are declared as linked to identity, not used for tracking, collected
-for App Functionality.
+If a backend, analytics, crash reporting, advertising SDK, or shared CloudKit
+database is ever added, update all three in the same release. A manifest that
+declares data while the questionnaire says "none" (or the reverse) is the kind
+of mismatch review checks for.
 
 ## Preview locally
 
